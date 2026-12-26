@@ -10,6 +10,7 @@ build = "build.rs"
 name = "nexusmeta_inspect"
 
 [dependencies]
+nexusmeta-protocol = { path = "../rs/protocol" }
 rust2go = "=0.4.3"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

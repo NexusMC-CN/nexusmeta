@@ -1,0 +1,23 @@
+[package]
+name = "nexusmeta-client"
+version = "0.1.0"
+edition = "2021"
+description = "Rust client for NexusMeta v1 snapshots"
+publish = false
+
+[dependencies]
+nexusmeta-protocol = { path = "protocol" }
+reqwest = { version = "0.12", default-features = false, features = ["gzip", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+time = { version = "0.3", default-features = false, features = ["parsing"] }
+url = "2"
+
+[dev-dependencies]
+flate2 = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[workspace]
+members = ["protocol"]
+resolver = "2"

@@ -325,8 +325,17 @@ name = "nexusmeta-inspect-rs"
 version = "0.1.0"
 dependencies = [
  "bindgen",
+ "nexusmeta-protocol",
  "rust2go",
  "rust2go-cli",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "nexusmeta-protocol"
+version = "0.1.0"
+dependencies = [
  "serde",
  "serde_json",
 ]

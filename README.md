@@ -101,7 +101,7 @@ Bedrock 侧读取 Nukkit 的 nukkit.yml、PMMP 原生 PHAR 的根 plugin.yml、E
 
 ## 启动器读取
 
-可使用 [Go 快照客户端](sdk/go/README.md)或 [TypeScript 快照客户端](sdk/npm/README.md)读取以下 HTTP／静态快照协议；npm 快照包不含 Wasm。需要在 Node 或浏览器中解析已有的本地资源字节时，可另装[Go/Wasm 本地解析包](sdk/inspect-npm/README.md)。Rust 应用可集成 [Rust 本地解析适配器](sdk/inspect-rs/README.md)。
+可使用 [Go 快照客户端](sdk/go/README.md)、[TypeScript 快照客户端](sdk/npm/README.md)或 [Rust 快照客户端](sdk/rs/README.md)读取以下 HTTP／静态快照协议；npm 快照包不含 Wasm。需要在 Node 或浏览器中解析已有的本地资源字节时，可另装[Go/Wasm 本地解析包](sdk/inspect-npm/README.md)。Rust 应用可集成 [Rust 本地解析适配器](sdk/inspect-rs/README.md)。
 
 1. GET `/v1/index.json`，取得 `snapshotId` 和 `manifestUrl`。
 2. GET 该 `manifestUrl`，固定这次读取的快照。
