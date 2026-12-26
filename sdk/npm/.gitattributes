@@ -1,0 +1,2 @@
+# Snapshot hashes and sizes cover exact fixture bytes on every checkout.
+/tests/fixtures/** -text

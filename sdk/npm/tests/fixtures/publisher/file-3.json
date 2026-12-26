@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "document_type": "installation_plan",
+  "game_id": "minecraft-java",
+  "game_version": "1.21",
+  "loader": "vanilla",
+  "side": "client",
+  "target": {},
+  "status": "described",
+  "java": {},
+  "launch": {
+    "mode": "client",
+    "game_arguments": null,
+    "jvm_arguments": null
+  },
+  "downloads": [],
+  "libraries": [],
+  "profiles": [],
+  "sources": [],
+  "diagnostics": []
+}

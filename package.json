@@ -1,0 +1,23 @@
+{
+  "name": "@nexusmc/nexusmeta",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "devEngines": { "packageManager": { "name": "pnpm", "version": "11.25.0", "onFail": "error" } },
+  "engines": { "node": "^22.19.0 || ^24.11.0 || >=26.0.0", "pnpm": "11.25.0" },
+  "scripts": {
+    "preinstall": "node scripts/check-pnpm.mjs",
+    "build": "node scripts/run.mjs build",
+    "deps:go": "node scripts/run.mjs deps",
+    "start": "node scripts/run.mjs start",
+    "dev": "node scripts/run.mjs dev",
+    "sync": "node scripts/run.mjs sync",
+    "inspect": "node scripts/run.mjs inspect",
+    "resolve": "node scripts/run.mjs resolve",
+    "export": "node scripts/run.mjs export",
+    "test": "node scripts/run.mjs test",
+    "test:race": "node scripts/run.mjs race",
+    "vet": "node scripts/run.mjs vet"
+  }
+}

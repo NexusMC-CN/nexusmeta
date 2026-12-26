@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "gameId": "minecraft-java",
+  "provider": "minecraft",
+  "gameVersions": [
+    {
+      "id": "1.21",
+      "type": "release"
+    }
+  ],
+  "loaderVersions": null,
+  "compatibility": {
+    "status": "unknown",
+    "pairs": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-10-31T00:00:00Z",
+  "files": [
+    {
+      "path": "catalogs/minecraft.json",
+      "sha256": "ff54c91bd159d281353294d4bd523ae24b0b61414cc830c883d23b75d9760ec3",
+      "size": 258,
+      "contentType": "application/json",
+      "provider": "minecraft"
+    },
+    {
+      "path": "sources/minecraft/0.json",
+      "sha256": "e64db0fde59206a0cf85c783e644f5e2ffd6a519dbf7d720cc9e5b0ace3d46a4",
+      "size": 15,
+      "contentType": "application/json",
+      "provider": "minecraft",
+      "source": {
+        "url": "https://example.com/manifest.json",
+        "contentType": "application/json",
+        "sha256": "e64db0fde59206a0cf85c783e644f5e2ffd6a519dbf7d720cc9e5b0ace3d46a4",
+        "fetchedAt": "2026-10-31T00:00:00Z"
+      }
+    },
+    {
+      "path": "resources/f8a752cf28cc70dc9989dc407ffee7b74e7cb460460d94adfc40f061a349877c.json",
+      "sha256": "f8a752cf28cc70dc9989dc407ffee7b74e7cb460460d94adfc40f061a349877c",
+      "size": 1027,
+      "contentType": "application/json",
+      "provider": ""
+    },
+    {
+      "path": "installations/e2d99f6ef8ada7300930c18c5d663e656eaeca4aecb7299d96b3c21a7be81b55.json",
+      "sha256": "e2d99f6ef8ada7300930c18c5d663e656eaeca4aecb7299d96b3c21a7be81b55",
+      "size": 410,
+      "contentType": "application/json",
+      "provider": ""
+    }
+  ]
+}

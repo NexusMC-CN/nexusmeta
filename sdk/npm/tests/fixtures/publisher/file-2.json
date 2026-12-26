@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "document_type": "resource_report",
+  "input_sha256": "d7925bc586f16a109460b1fada1162ca689dceafd1206349833e04d9ae7002ce",
+  "input_size": 83,
+  "status": "complete",
+  "components": [
+    {
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "loader": "fabric",
+      "id": "client_fixture",
+      "version": "1.0.0",
+      "display_name": "Client Fixture",
+      "environment": "*",
+      "scope": "package",
+      "descriptor_path": "fabric.mod.json",
+      "descriptor_sha256": "d7925bc586f16a109460b1fada1162ca689dceafd1206349833e04d9ae7002ce",
+      "constraints": {
+        "schema_version": 1
+      },
+      "dependencies": {}
+    }
+  ],
+  "descriptors": [
+    {
+      "path": "fabric.mod.json",
+      "sha256": "d7925bc586f16a109460b1fada1162ca689dceafd1206349833e04d9ae7002ce",
+      "format": "fabric",
+      "raw": {
+        "schemaVersion": 1,
+        "id": "client_fixture",
+        "version": "1.0.0",
+        "name": "Client Fixture"
+      }
+    }
+  ],
+  "diagnostics": []
+}
